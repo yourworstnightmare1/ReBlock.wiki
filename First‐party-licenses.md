@@ -1,3 +1,6 @@
+> [!TIP]
+> First party licenses can also be viewed at our [official website](https://sites.google.com/view/reblock).
+
 # ReBlock
 Copyright 2024 ReBlock Projections and yourworstnightmare1
 
