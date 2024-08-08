@@ -1,5 +1,5 @@
 > [!TIP]
-> First party licenses can also be viewed at our [official website](https://sites.google.com/view/reblock).
+> Third party licenses can also be viewed at our [official website](https://sites.google.com/view/reblock).
 
 ## PowerShell
 Copyright (c) Microsoft Corporation.
