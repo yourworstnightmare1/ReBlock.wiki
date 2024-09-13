@@ -4,5 +4,5 @@ Copyright © 2024 yourworstnightmare1 and ReBlock Projections. All ReBlock appli
 
 ***
 
-| [Third-party licenses](https://sites.google.com/view/reblock/legal/license-agreements) | [Privacy Policy](https://sites.google.com/view/reblock/legal/privacy-policy) | [Official website](https://sites.google.com/view/reblock) |
-[Other applications](https://github.com/yourworstnightmare1) |
+ [Third-party licenses](https://sites.google.com/view/reblock/legal/license-agreements) | [Privacy Policy](https://sites.google.com/view/reblock/legal/privacy-policy) | [Official website](https://sites.google.com/view/reblock) |
+[Other applications](https://github.com/yourworstnightmare1)
