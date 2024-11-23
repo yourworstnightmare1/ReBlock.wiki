@@ -10,4 +10,4 @@
 
 ### **[Installing ReBlock](https://github.com/yourworstnightmare1/ReBlock/wiki/Installing-ReBlock)**
 
-### **[Error Codes](https://github.com/yourworstnightmare1/ReBlocl/wiki/Error-Codes)**
+### **[Error Codes](https://github.com/yourworstnightmare1/ReBlock/wiki/Error-Codes)**
