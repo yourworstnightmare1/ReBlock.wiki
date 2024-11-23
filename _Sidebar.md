@@ -8,6 +8,6 @@
 
 ---
 
-### **[Installing ReBlock](https://github.com/yourworstnightmare1/wiki/Installing-ReBlock)**
+### **[Installing ReBlock](https://github.com/yourworstnightmare1/ReBlock/wiki/Installing-ReBlock)**
 
-### **[Error Codes](https://github.com/yourworstnightmare1/wiki/Error-Codes)**
+### **[Error Codes](https://github.com/yourworstnightmare1/ReBlocl/wiki/Error-Codes)**
