@@ -5,7 +5,7 @@
 This is the official wiki for ReBlock, which has detailed documentation for ReBlock to help developers and users get around the app.
 \
 \
-Current ReBlock version: **[v1.0w](https://github.com/yourworstnightmare1/ReBlock/releases/tag/v1.0w)**
+Current ReBlock version: **[v1.0w](https://github.com/yourworstnightmare1/ReBlock/releases/latest)**
 \
 Wiki updated to support version: **[v1.0w](https://github.com/yourworstnightmare1/ReBlock/releases/tag/v1.0w)**
 
